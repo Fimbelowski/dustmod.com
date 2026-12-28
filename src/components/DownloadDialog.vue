@@ -118,7 +118,7 @@ const ARCHITECTURE_OPTIONS: SelectOption[] = [
 const GRAPHICS_OPTIONS: SelectOption[] = [
   {
     title: "DirectX 12",
-    value: "dx12",
+    value: "_dx12",
   },
   {
     title: "DirectX 9",
@@ -126,7 +126,7 @@ const GRAPHICS_OPTIONS: SelectOption[] = [
   },
   {
     title: "SDL2",
-    value: "sdl2",
+    value: "_sdl2",
   },
 ];
 
